@@ -1,0 +1,32 @@
+========================================================================
+PERTURBATION SWEEP — GO/NO-GO REPORT
+========================================================================
+sigmas tested: [0.0, 0.1, 0.5, 1.0, 2.0, 5.0]
+total trials: 60
+
+   sigma    n  route%   score_mean   score_std  drc_mean  len_mean
+------------------------------------------------------------------------
+    0.00   10    100%        463.2         0.0       6.0     163.2
+    0.10   10    100%       1353.3        88.9      23.8     163.3
+    0.50   10    100%       1983.2       280.3      36.4     163.2
+    1.00   10    100%       3184.6       746.2      60.0     164.6
+    2.00   10    100%       5760.4      2711.3     108.7     165.4
+    5.00   10    100%      12133.4      6273.7     219.0     143.4
+
+[1] Monotonicity: score strictly increases with sigma? PASS
+    sequence: 463.2 -> 1353.3 -> 1983.2 -> 3184.6 -> 5760.4 -> 12133.4
+[2] Signal vs noise: consecutive-bucket SNR >= 1.0? FAIL
+    0.1->0.5: gap=629.9 noise=280.3 snr=2.25
+    0.5->1.0: gap=1201.4 noise=746.2 snr=1.61
+    1.0->2.0: gap=2575.8 noise=2711.3 snr=0.95
+    2.0->5.0: gap=6372.9 noise=6273.7 snr=1.02
+[3] Routability at sigma=0.1: rate=100%, need >= 80%. PASS
+
+========================================================================
+VERDICT: NO-GO
+  The eval doesn't meet the criteria for a reliable fitness signal.
+  Inspect failing tests above and decide whether to:
+   - swap the autorouter for something less noisy,
+   - rebalance the scoring weights,
+   - or pick a smaller / different baseline board.
+========================================================================

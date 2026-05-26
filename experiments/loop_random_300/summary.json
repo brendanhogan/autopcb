@@ -1,0 +1,11 @@
+{
+  "iters": 300,
+  "accepted": 56,
+  "accept_rate": 0.18666666666666668,
+  "start_score": 11122.993011999517,
+  "final_score": 3223.5395487877236,
+  "best_score": 3223.5395487877236,
+  "wall_time_s": 1353.2973001003265,
+  "proposer": "random",
+  "seed": 0
+}

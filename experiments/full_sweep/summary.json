@@ -1,0 +1,80 @@
+{
+  "0.0": {
+    "n_total": 10,
+    "n_routed": 10,
+    "route_success_rate": 1.0,
+    "n_drc_clean": 0,
+    "drc_clean_rate": 0.0,
+    "score_mean": 463.1569551175726,
+    "score_stdev": 0.0,
+    "trace_length_mean": 163.15695511757258,
+    "trace_length_stdev": 0.0,
+    "drc_mean": 6,
+    "drc_stdev": 0.0
+  },
+  "0.1": {
+    "n_total": 10,
+    "n_routed": 10,
+    "route_success_rate": 1.0,
+    "n_drc_clean": 0,
+    "drc_clean_rate": 0.0,
+    "score_mean": 1353.2816117826674,
+    "score_stdev": 88.91054282340991,
+    "trace_length_mean": 163.28161178266748,
+    "trace_length_stdev": 0.46355970017941356,
+    "drc_mean": 23.8,
+    "drc_stdev": 1.7776388834631178
+  },
+  "0.5": {
+    "n_total": 10,
+    "n_routed": 10,
+    "route_success_rate": 1.0,
+    "n_drc_clean": 0,
+    "drc_clean_rate": 0.0,
+    "score_mean": 1983.195807841996,
+    "score_stdev": 280.3212869350611,
+    "trace_length_mean": 163.19580784199604,
+    "trace_length_stdev": 2.844198343568981,
+    "drc_mean": 36.4,
+    "drc_stdev": 5.589275444992848
+  },
+  "1.0": {
+    "n_total": 10,
+    "n_routed": 10,
+    "route_success_rate": 1.0,
+    "n_drc_clean": 0,
+    "drc_clean_rate": 0.0,
+    "score_mean": 3184.6362762698564,
+    "score_stdev": 746.2372800126229,
+    "trace_length_mean": 164.63627626985627,
+    "trace_length_stdev": 5.042727019908847,
+    "drc_mean": 60,
+    "drc_stdev": 14.98666073546739
+  },
+  "2.0": {
+    "n_total": 10,
+    "n_routed": 10,
+    "route_success_rate": 1.0,
+    "n_drc_clean": 0,
+    "drc_clean_rate": 0.0,
+    "score_mean": 5760.443283642954,
+    "score_stdev": 2711.2563626195465,
+    "trace_length_mean": 165.44328364295404,
+    "trace_length_stdev": 10.54975782292719,
+    "drc_mean": 108.7,
+    "drc_stdev": 51.58885538563538
+  },
+  "5.0": {
+    "n_total": 10,
+    "n_routed": 10,
+    "route_success_rate": 1.0,
+    "n_drc_clean": 0,
+    "drc_clean_rate": 0.0,
+    "score_mean": 12133.383384673696,
+    "score_stdev": 6273.676301658829,
+    "trace_length_mean": 143.38338467369658,
+    "trace_length_stdev": 33.05558114981306,
+    "drc_mean": 219,
+    "drc_stdev": 122.87636062318903
+  }
+}

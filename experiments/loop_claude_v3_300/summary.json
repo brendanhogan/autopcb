@@ -1,0 +1,11 @@
+{
+  "iters": 300,
+  "accepted": 29,
+  "accept_rate": 0.09666666666666666,
+  "start_score": 11122.993011999517,
+  "final_score": 1639.9940058572124,
+  "best_score": 1639.9940058572124,
+  "wall_time_s": 2406.4712007045746,
+  "proposer": "claude",
+  "seed": 0
+}

@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# OS
+.DS_Store
+
+# Secrets — defense in depth, none should ever be in repo
+.env
+.env.*
+*.envrc
+secrets/
+*.key
+*api_key*
+
+# FreeRouting — third-party JAR, redistribute via README instead
+tools/*.jar
+tools/logs/
+
+# Run logs
+logs/
+
+# Loop scratch directories (re-created on every run; large)
+experiments/*/work/
+assets/work_*/
+assets/*/work_*/
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp

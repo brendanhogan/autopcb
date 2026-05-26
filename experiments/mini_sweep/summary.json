@@ -1,0 +1,29 @@
+{
+  "0.0": {
+    "n_total": 3,
+    "n_drc_pass": 0,
+    "drc_pass_rate": 0.0,
+    "score_mean": null,
+    "score_stdev": null,
+    "trace_length_mean": null,
+    "via_count_mean": null
+  },
+  "1.0": {
+    "n_total": 3,
+    "n_drc_pass": 0,
+    "drc_pass_rate": 0.0,
+    "score_mean": null,
+    "score_stdev": null,
+    "trace_length_mean": null,
+    "via_count_mean": null
+  },
+  "5.0": {
+    "n_total": 3,
+    "n_drc_pass": 0,
+    "drc_pass_rate": 0.0,
+    "score_mean": null,
+    "score_stdev": null,
+    "trace_length_mean": null,
+    "via_count_mean": null
+  }
+}
